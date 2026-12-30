@@ -13,10 +13,9 @@ I'm Heythem, a full-stack software engineer in Chlef, Algeria. I work at Omran S
 ### Things I built
 
 <p>
-  <a href="https://heythem.tech/work/slide"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-slide-dark.svg"><img src="./assets/work-slide-light.svg" width="410" alt="Slide. Shop management and checkout for supermarkets. The till keeps selling when the network drops."></picture></a>
+  <a href="https://imeetslide.com/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/work-slide-small-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/work-slide-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/work-slide-dark.svg"><img src="./assets/work-slide-light.svg" width="824" alt="Slide. Shop management and checkout for supermarkets. The till keeps selling when the network drops."></picture></a>
   <a href="https://github.com/aimeurheythem/laggy"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-laggy-dark.svg"><img src="./assets/work-laggy-light.svg" width="410" alt="Laggy. Finds what makes a Windows PC lag in games and fixes it. All 55 tweaks can be undone."></picture></a>
   <a href="https://github.com/aimeurheythem/macDOCK"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-macdock-dark.svg"><img src="./assets/work-macdock-light.svg" width="410" alt="MacDock. Gives Windows a Mac-style desktop: a dock, menu bar, Finder and Spotlight search."></picture></a>
-  <a href="https://heythem.tech/work/cctv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-cameras-dark.svg"><img src="./assets/work-cameras-light.svg" width="410" alt="Multi-site cameras. Live security cameras from every site in one app, on web, desktop and mobile."></picture></a>
 </p>
 
 ### What I work with
